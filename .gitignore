@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userprefs
+*.log
+*.pdb
+*.opendb
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+
+# Packages
+packages/
+
+# Rider
+.idea/
+
+# DotNet tools
+.config/dotnet-tools.json
